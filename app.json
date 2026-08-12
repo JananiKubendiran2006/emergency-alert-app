@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Emergency Alert",
+    "slug": "emergency-alert-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#B00020"
+    },
+    "android": {
+      "package": "com.jananik.emergencyalertapp",
+      "adaptiveIcon": {
+        "backgroundColor": "#B00020"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "123040c9-af4d-4862-9f5c-d5869bfb5de7"
+      }
+    }
+  }
+}
