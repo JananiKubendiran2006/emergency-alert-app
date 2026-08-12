@@ -75,3 +75,6 @@ The debug APK will appear at
   an alert from one device/browser and it appears instantly on another.
 - Auth is optional by design per the task — guests can view + publish
   alerts too, matching the "optional but preferred" requirement.
+
+## 📱 Download APK
+[Click here to download the APK](https://drive.google.com/file/d/1eaAJZTaD4k2TXf1ECuwoTV_kEkS_5MpT/view?usp=sharing)
